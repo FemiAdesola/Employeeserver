@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(165, 175, 135);
+}
+h1{
+    color: blue;
+}
+
+
+
+input[readonly]{
+    background-color: lightgray;
+}
+
+main, form {
+    display:grid;
+    align-items: center;
+    justify-content: center;
+}
+
+table{
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+
+table,th,td{
+    border: 1px solid black;
+    padding: 0.5em;
+}
+thead{
+background-color: lightgreen;
+}

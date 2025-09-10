@@ -1,0 +1,4 @@
+{
+    "storageFile":"employees.json",
+    "adapterFile":"employeeAdaptor.js"
+}

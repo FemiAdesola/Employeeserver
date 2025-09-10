@@ -1,0 +1,46 @@
+h1{
+    color:red;
+}
+
+input[readonly]{
+    background-color: lightgray;
+}
+
+main, form {
+    display:grid;
+    align-items: center;
+    justify-content: center;
+}
+
+table{
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+
+table,th,td{
+    border: 1px solid black;
+    padding: 0.5em;
+}
+thead{
+background-color: lightgreen;
+}
+
+button{
+    font-family: sans-serif;
+    width: 13em;
+    height: 2em;
+}
+
+p.info{
+    border: 2px solid green;
+    padding: 1em;
+}
+
+p.error{
+    border: 2px dashed green;
+    padding: 1em;
+}
+
+h1.error{
+   color: red;
+}

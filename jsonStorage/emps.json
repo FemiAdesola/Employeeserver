@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "firstName": "Leila",
+        "lastName": "Hokki",
+        "department": "ICT",
+        "salary": 4000
+    },
+    {
+        "id": 2,
+        "firstName": "Matt",
+        "lastName": "River",
+        "department": "ICT",
+        "salary": 4000
+    },
+    {
+        "id": 3,
+        "firstName": "Femi",
+        "lastName": "Adesola",
+        "department": "ICT",
+        "salary": 4000
+    },
+    {
+        "id": "4",
+        "firstName": "Ade",
+        "lastName": "Adesola",
+        "department": "ICT",
+        "salary": 5000
+    },
+    {
+        "id": 4,
+        "firstName": "Ade",
+        "lastName": "Adesola",
+        "department": "ICT",
+        "salary": 5000
+    }
+]
